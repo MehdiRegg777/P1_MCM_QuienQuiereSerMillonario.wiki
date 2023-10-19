@@ -1,3 +1,6 @@
-# Documentació del _wireframe_ i els diagrames de flux.
-Hem fet la maquetació en una pàgina anomenada [Figma](https://www.figma.com).
+# Documentació del _wireframe_ i els diagrames de flux
+Hem fet la maquetació en una pàgina anomenada [Figma](https://www.figma.com). Podeu veure la nostra maquetació [aquí](https://www.figma.com/file/DAdGMPvnU4jp1njC9RVMqo/Untitled?type=design&node-id=2%3A42&mode=design&t=9NQziBx9GftEf78S-1).
 
+
+La paleta de 5 colors utilitzada ha estat la següent: un blau amb el codi hexadecimal #080357;
+tres taronjes amb el codis hexadecimals, #FF9F1C, #FFC15E i #F5FF90; i finalment, un verd amb el codi hexadecimal #D6FFB7. Hem escollit aquestes car són els colors que donen personalitat al programa original i voliem que la nostra página sigués fidel a la realitat.
