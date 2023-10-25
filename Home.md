@@ -5,4 +5,4 @@ La paleta de 5 colors utilitzada ha estat la següent: un blau amb el codi hexad
 tres taronjes amb el codis hexadecimals, #FF9F1C, #FFC15E i #F5FF90; i finalment, un verd amb el codi hexadecimal #D6FFB7. Hem escollit aquestes car són els colors que donen personalitat al programa original i voliem que la nostra página sigués fidel a la realitat.
 
 El nostre diagrama de fluxe és el següent:
-![Projecte20232024 drawio (1)](https://github.com/MehdiRegg777/P1_MCM_QuienQuiereSerMillonario/assets/119882400/297eea27-c2e1-4721-a995-95cca45f15c2)
+![Projecte20232024 (1) drawio](https://github.com/MehdiRegg777/P1_MCM_QuienQuiereSerMillonario/assets/119882400/5f3e7c3f-f817-430e-89e6-6298af70b226)
