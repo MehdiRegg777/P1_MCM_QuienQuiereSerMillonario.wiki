@@ -6,3 +6,7 @@ tres taronjes amb el codis hexadecimals, #FF9F1C, #FFC15E i #F5FF90; i finalment
 
 El nostre diagrama de fluxe és el següent:
 ![Projecte20232024 (1) drawio](https://github.com/MehdiRegg777/P1_MCM_QuienQuiereSerMillonario/assets/119882400/5f3e7c3f-f817-430e-89e6-6298af70b226)
+
+# Comodí del públic
+## Animació i música
+Quan l'usuari fa clic al botó del comodí del públic, s'obre una petita finestra a la mateixa pàgina, on comença a escoltar-se una cançó. Hem escollit la cançó de "_Victory_" de Thomas Bergersen com a música épica. Mentre va sonant, apareix una imatge de un públic la qual fa _zoom_ i torna a la seva posició original unes quantes vegades fins que pasen els cinc segons de duració de l'animació. Després d'aquesta espera, apareixen les estadístiques mentre encara va sonant la música. Si l'usuari tanca aquesta finestra la música deixa de sonar i el botó del comodí del public es queda bloquejat i no es pot utilitzar més.
